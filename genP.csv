@@ -1,0 +1,93 @@
+base_prompt,edit_prompt,img_path
+a small brown dog sitting on a cushion,a small white dog sitting on a cushion,data_images/img_0.png
+a red tulip in a glass vase,a yellow tulip in a glass vase,data_images/img_1.png
+a wooden chair near a window,a metal chair near a window,data_images/img_2.png
+a grey cat sleeping on a blanket,a black cat sleeping on a blanket,data_images/img_3.png
+a sunflower in a ceramic pot,a rose in a ceramic pot,data_images/img_4.png
+a blue bicycle leaning on a fence,a green bicycle leaning on a fence,data_images/img_5.png
+a teddy bear on a wooden shelf,a toy rabbit on a wooden shelf,data_images/img_6.png
+a potted orchid on a table,a potted lily on a table,data_images/img_7.png
+a golden retriever standing in a field,a labrador standing in a field,data_images/img_8.png
+a stack of old books on a desk,a stack of new books on a desk,data_images/img_9.png
+a red rose under soft light,a pink rose under soft light,data_images/img_10.png
+a black camera on a white table,a silver camera on a white table,data_images/img_11.png
+a yellow daisy in a small pot,a pink daisy in a small pot,data_images/img_12.png
+a fluffy white cat sitting on a chair,a fluffy white rabbit sitting on a chair,data_images/img_13.png
+a ceramic teapot on a tray,a metal teapot on a tray,data_images/img_14.png
+a brown horse grazing in a meadow,a black horse grazing in a meadow,data_images/img_15.png
+a purple flower in sunlight,a blue flower in sunlight,data_images/img_16.png
+a glass bottle on a countertop,a plastic bottle on a countertop,data_images/img_17.png
+a blue jay perched on a branch,a sparrow perched on a branch,data_images/img_18.png
+a red apple on a plate,a green apple on a plate,data_images/img_19.png
+a bouquet of roses in a vase,a bouquet of lilies in a vase,data_images/img_20.png
+a green backpack on the floor,a blue backpack on the floor,data_images/img_21.png
+a white puppy playing with a ball,a brown puppy playing with a ball,data_images/img_22.png
+a potted cactus on a shelf,a potted fern on a shelf,data_images/img_23.png
+a yellow sunflower against a wall,a red sunflower against a wall,data_images/img_24.png
+a violin on a table,a guitar on a table,data_images/img_25.png
+a kitten sitting in a basket,a puppy sitting in a basket,data_images/img_26.png
+a white flower in the garden,a purple flower in the garden,data_images/img_27.png
+a ceramic mug near a notebook,a glass mug near a notebook,data_images/img_28.png
+a pink flower blooming,a white flower blooming,data_images/img_29.png
+a brown dog next to a bowl,a black dog next to a bowl,data_images/img_30.png
+a pair of running shoes,a pair of hiking shoes,data_images/img_31.png
+a bright red tulip outdoors,a bright orange tulip outdoors,data_images/img_32.png
+a stuffed panda toy,a stuffed bear toy,data_images/img_33.png
+a silver laptop on a desk,a black laptop on a desk,data_images/img_34.png
+a pot of marigold flowers,a pot of daisy flowers,data_images/img_35.png
+a bird sitting near a fountain,a bird sitting near a pond,data_images/img_36.png
+a blue water bottle,a red water bottle,data_images/img_37.png
+a wooden table with a plant,a wooden table with a lamp,data_images/img_38.png
+a calico cat grooming itself,a grey cat grooming itself,data_images/img_39.png
+a poodle sitting on grass,a husky sitting on grass,data_images/img_40.png
+a bouquet of white flowers,a bouquet of red flowers,data_images/img_41.png
+a red ball on a carpet,a blue ball on a carpet,data_images/img_42.png
+a golden fish in a bowl,a silver fish in a bowl,data_images/img_43.png
+a basket of fresh oranges,a basket of fresh apples,data_images/img_44.png
+a pot of lavender near a window,a pot of tulips near a window,data_images/img_45.png
+a ceramic bowl with fruit,a metal bowl with fruit,data_images/img_46.png
+a small garden rose,a large garden rose,data_images/img_47.png
+a blue umbrella leaning on a chair,a red umbrella leaning on a chair,data_images/img_48.png
+a fluffy kitten under sunlight,a fluffy puppy under sunlight,data_images/img_49.png
+a yellow lily in a pot,a purple lily in a pot,data_images/img_50.png
+a black wallet on a table,a brown wallet on a table,data_images/img_51.png
+a small birdhouse near a tree,a small lantern near a tree,data_images/img_52.png
+a toy car on the floor,a toy train on the floor,data_images/img_53.png
+a red flower on a stone,a white flower on a stone,data_images/img_54.png
+a brown dog drinking water,a brown dog eating food,data_images/img_55.png
+a vintage clock on the shelf,a modern clock on the shelf,data_images/img_56.png
+a stack of white plates,a stack of blue plates,data_images/img_57.png
+a hibiscus flower in sunlight,a lotus flower in sunlight,data_images/img_58.png
+a small kitten walking on grass,a small kitten walking on sand,data_images/img_59.png
+a wooden box on the table,a cardboard box on the table,data_images/img_60.png
+a parrot on a perch,a cockatoo on a perch,data_images/img_61.png
+a red cup on the counter,a blue cup on the counter,data_images/img_62.png
+a pot of sunflowers,a pot of roses,data_images/img_63.png
+a squirrel holding a nut,a squirrel holding a leaf,data_images/img_64.png
+a pink orchid in a pot,a white orchid in a pot,data_images/img_65.png
+a black pen on a notebook,a blue pen on a notebook,data_images/img_66.png
+a golden retriever puppy,a german shepherd puppy,data_images/img_67.png
+a single daisy in a jar,a single tulip in a jar,data_images/img_68.png
+a bicycle helmet on a table,a motorcycle helmet on a table,data_images/img_69.png
+a plant in a clay pot,a plant in a metal pot,data_images/img_70.png
+a white cat near a plant,a black cat near a plant,data_images/img_71.png
+a bunch of tulips,a bunch of roses,data_images/img_72.png
+a pot of jasmine flowers,a pot of marigold flowers,data_images/img_73.png
+a grey rabbit in the garden,a grey rabbit under a tree,data_images/img_74.png
+a ceramic lamp on a desk,a metal lamp on a desk,data_images/img_75.png
+a bird sitting on a rock,a bird sitting on a leaf,data_images/img_76.png
+a small cactus in a pot,a small bonsai in a pot,data_images/img_77.png
+a yellow flower near a fence,a blue flower near a fence,data_images/img_78.png
+a brown puppy sleeping,a white puppy sleeping,data_images/img_79.png
+a red notebook on a table,a green notebook on a table,data_images/img_80.png
+a vase of carnations,a vase of daisies,data_images/img_81.png
+a pot of violets,a pot of tulips,data_images/img_82.png
+a cat sitting near flowers,a dog sitting near flowers,data_images/img_83.png
+a rose on a wooden bench,a lily on a wooden bench,data_images/img_84.png
+a white lily on a stone,a red lily on a stone,data_images/img_85.png
+a teddy bear on a couch,a pillow on a couch,data_images/img_86.png
+a bowl with red apples,a bowl with green apples,data_images/img_87.png
+a white flower next to rocks,a blue flower next to rocks,data_images/img_88.png
+a tabby cat on a bed,a black cat on a bed,data_images/img_89.png
+a sunflower in a pot,a daisy in a pot,data_images/img_90.png
+a bouquet of tulips,a bouquet of roses,data_images/img_91.png
